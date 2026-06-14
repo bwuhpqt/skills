@@ -1,0 +1,4 @@
+interface:
+  display_name: "A-Share Stock Data"
+  short_description: "Fetch A-share prices and market caps."
+  default_prompt: "Use $a-share-stock-data to fetch recent A-share stock prices and market-cap data."
